@@ -1,0 +1,12 @@
+{
+  "extends": "tsconfig/exiry.json",
+  "compilerOptions": {
+    "paths": {
+      "@main/*": ["./src/main/*"],
+      "@exiry/core/*": ["./src/core/*"],
+      "@exiry/utils/*": ["./src/core/utils/*"]
+    }
+  },
+  "include": ["src"],
+  "files": ["src/core/@types/global.d.ts"]
+}

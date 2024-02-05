@@ -1,0 +1,20 @@
+{
+  "slugs": {
+    "ticket-assign-to-you": "The ticket {{ticketId}} of {{customerName}} is assigned to you",
+    "customer-responded-to-ticket": "{{customerFullName}} replied {{content}} regarding the ticket {{ticketId}}",
+    "customer-canceled-ticket": "{{customerFullName}} canceled the ticket {{ticketId}}",
+    "customer-accepted-proposed-estimation": "{{customerFullName}} accepted the proposed estimation of the ticket {{ticketId}}",
+    "customer-refused-proposed-estimation": "{{customerFullName}} declined the proposed ticket estimation {{ticketId}}",
+    "customer-accepted-proposed-solution": "{{customerFullName}} accepted the proposed solution of the ticket {{ticketId}}",
+    "customer-refused-proposed-solution": "{{customerFullName}} declined the proposed solution of the ticket {{ticketId}}",
+    "customer-created-ticket": "{{customerFullName}} created the ticket {{ticketId}} {{subject}}",
+    "customer-removed-ticket": "{{customerFullName}} deleted the ticket {{ticketId}}",
+    "customer-added-rating": "{{customerFullName}} noted {{rating}} the ticket {{ticketId}}",
+    "ticket-is-closed-cron": "The ticket {{ticketId}} is closed automatically",
+    "ticket-assign-to-you-isEstimated": "The ticket {{ticketId}} is estimated: {{estimationValue}}"
+  },
+  "you_have_N_ticket_unseen_zero": "No new notification",
+  "you_have_N_ticket_unseen_one": "1 unread notification",
+  "you_have_N_ticket_unseen_other": "{{count}} new notifications",
+  "read_all": "Mark all as seen"
+}

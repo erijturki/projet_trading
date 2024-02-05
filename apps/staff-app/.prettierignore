@@ -1,0 +1,7 @@
+**/.git
+**/.svn
+**/.hg
+**/.husky
+package-lock.json
+yarn.lock
+package.json

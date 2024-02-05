@@ -1,0 +1,15 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  "editor.formatOnSave": true,
+  "cSpell.words": [
+    "exiry",
+    "headercolumn",
+    "openai",
+    "Phusion",
+    "produit",
+    "Tekru",
+    "timdesk"
+  ]
+}

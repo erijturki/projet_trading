@@ -1,0 +1,38 @@
+{
+  "default_dev_env": "local",
+  "default_port": 8880,
+  "project": {
+    "name": "Exiry",
+    "logo": {
+      "alt": "Logo of Exiry",
+      "url": "https://tekru.net/wp-content/uploads/2019/09/tekru-logo@2x.png",
+      "width": 129
+    }
+  },
+  "local": {
+    "jwt_secret": "UeHwvTc!83M5",
+    "port": 8880,
+    "cleanOnStart": true,
+    "db": {
+      "username": "root",
+      "password": "",
+      "database": "ditra",
+      "host": "localhost",
+      "dialect": "mysql",
+      "tablePrefix": "tbl_"
+    },
+    "urls": {
+      "frontend": "http://localhost:3000/",
+      "server": "http://localhost:8880/"
+    },
+    "email": {
+      "host": "smtp.ethereal.email",
+      "secure": false,
+      "require_TLS": true,
+      "port": 587,
+      "username": "adah.crooks91@ethereal.email",
+      "password": "yWbQJesE9TFBJYvkFN"
+    },
+    "third_party": {}
+  }
+}

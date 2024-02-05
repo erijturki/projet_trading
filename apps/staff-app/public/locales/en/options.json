@@ -1,0 +1,66 @@
+{
+  "units": {
+    "day": "Day",
+    "day_other": "Days",
+    "hour": "Hour",
+    "hour_other": "Hours",
+    "week": "Week",
+    "week_other": "weeks",
+    "hour_one": "Hour",
+    "day_one": "Day",
+    "week_one": "Week"
+  },
+  "groups": {
+    "general": "General",
+    "email": "E-mail",
+    "file-storage": "Files",
+    "Ticket": "Ticket",
+    "Ticket_desc": "Administer the business values ​​of the  platform",
+    "users": "Users",
+    "imap_Config": "Email server",
+    "logo": "Logo"
+  },
+  "i": {
+    "email_default_address": "Default email address",
+    "email_default_sender_name": "Default sender name",
+    "email_subject_prefix": "Prefix on subjects",
+    "platform_support_email": "Support email",
+    "platform_default_signature": "Default email signature",
+    "azure-storage-connection-string": "Azure Blob connection key",
+    "storage-type": "Storage type",
+    "upload-folder": "Upload destination",
+    "allowed-upload-types": "Allowed file types",
+    "max-upload-file-size": "Maximum upload size (Megabytes)",
+    "days-before-closing-unsigned-tickets": "Number of days for closing tickets",
+    "days-notify-contact-ticket-closing-by-cron": "Number of days to notify the customer contact before the automatic closure of his ticket",
+    "exchangeRate": "Exchange rate",
+    "estimation-tries": "Maximum estimate test",
+    "estimation-tries_desc": "Maximum number of estimation attempts before the ticket is automatically closed.",
+    "default_language": "Default language",
+    "default_role": "Default role",
+    "ignore_not_found_email_on_forget_password": "Ignore email not found when forget password",
+    "ignore_not_found_email_on_forget_password_desc": "Notify the user that the email exists on the platform when forgetting the password",
+    "require_email_validation_to_login": "Require email validation to login",
+    "require_email_validation_to_login_desc": "Request email validation when connecting to the platform",
+    "session_lifespan": "Session lifetime",
+    "reset_passkey_lifespan": "Forgot Password Key Lifetime",
+    "use_email_validation": "Request email validation",
+    "use_email_validation_desc": "Ask for email validation when creating an account",
+    "customer_contact_default_role": "Default Customer Contact Role",
+    "imap_user": "Email",
+    "imap_password": "Password",
+    "imap_host": "Host",
+    "imap_port": "Port",
+    "light_modo_logo": "Normal mode logo",
+    "dark_modo_logo": "Dark mode logo",
+    "logo_dimension_alert": "The dimensions of the logos must not exceed the following sizes",
+    "upload_logo": "Upload logo"
+  },
+  "success": {
+    "save": "Options are updated successfully"
+  },
+  "error": {
+    "save": "Failed to save options"
+  },
+  "config": "Configuration"
+}

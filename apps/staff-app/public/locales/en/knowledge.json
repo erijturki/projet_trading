@@ -1,0 +1,56 @@
+{
+  "n_article": "{{count}} article",
+  "isPublic": "public",
+  "isActive": "Enabled",
+  "title": "Title",
+  "description": "Description",
+  "language": "Language",
+  "create_category": "Add a category",
+  "isPublished": "Posted",
+  "isInternal": "Internal",
+  "order": "Order",
+  "article_number": "N. articles",
+  "createdAt": "Creation date",
+  "categories_list": "List of article categories",
+  "categories_list_desc": "Categories synchronized with the CRM for a personalized experience",
+  "update_category": "Category update",
+  "update_article": "Article update",
+  "create_article": "Add an article",
+  "slug": "Slug",
+  "subject": "Subject",
+  "Kb_category_id": "Article Categories",
+  "write_article": "Write the article",
+  "articles_list": "List of articles",
+  "articles_list_desc": "Articles synchronized with the CRM for a personalized experience",
+  "dislikeCount": "Dislikes",
+  "likeCount": "Likes",
+  "createdBy": "Created by",
+  "category": "Category",
+  "no__access": "You don't have access\nPlease contact an administrator",
+
+  "validation": {
+    "delete_category": "Do you want to confirm the deletion of the category",
+    "delete_category_desc": "By deleting this category, you cannot go back.",
+    "delete_article": "Do you want to confirm the deletion of the article",
+    "delete_article_desc": "By deleting this article, you cannot go back."
+  },
+  "error": {
+    "delete_category": "Error deleting category",
+    "update_category": "Error updating category",
+    "create_category": "Error creating category",
+    "delete_article": "Error deleting article",
+    "update_article": "Error updating article",
+    "create_article": "Error creating article"
+  },
+  "success": {
+    "delete_category": "The category is deleted successfully",
+    "update_category": "The category is updated successfully",
+    "create_category": "The category is successfully created",
+    "delete_article": "Article is deleted successfully",
+    "update_article": "The article is updated successfully",
+    "create_article": "The article is created successfully"
+  },
+  "n_article_one": "{{count}} article",
+  "n_article_other": "{{count}} items",
+  "like_dislike": "Like / Dislike"
+}

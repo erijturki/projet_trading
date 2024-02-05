@@ -1,0 +1,48 @@
+{
+  "title": "Currency management",
+  "unblock": "Unlock",
+  "block": "To block",
+  "blocked": "Blocked",
+  "currencies": "Currencies",
+  "exchange_rate": "Exchange rate",
+  "update_currencies_exchange_rates": "Change exchange rates",
+  "currencies_list": "The list of currencies",
+  "symbol": "Symbol",
+  "decimals": "Decimal",
+  "name": "Name",
+  "update_currency": "Currency update",
+  "create_currency": "Add currency",
+  "validation": {
+    "delete_currency": "Are you sure you want to delete this currency",
+    "delete_currency_desc": "By deleting this currency, you cannot go back.",
+    "unblock": "Are you sure you want to unlock this currency",
+    "unblock_desc": "By unlocking this currency, you can now use it.",
+    "block": "Are you sure you want to block this currency",
+    "block_desc": "By blocking this currency, you can no longer use it."
+  },
+  "error": {
+    "create": "Error creating Currency",
+    "update": "Error updating Currency",
+    "updated": "Error updating currency exchange rates",
+    "delete": "Error deleting Currency",
+    "unblock": "Error unblocking currency",
+    "block": "Error when blocking currency"
+  },
+  "success": {
+    "create": "Currency is successfully created",
+    "update": "Currency is updated",
+    "updated": "The currency exchange rate is updated",
+    "delete": "Currency is deleted successfully",
+    "unblock": "The currency is successfully unlocked",
+    "block": "The currency is blocked successfully"
+  },
+  "tabs": {
+    "list": "List",
+    "exchange_rate": "Exchange rate"
+  },
+  "Dinar Tunisien": "Tunisian Dinar",
+  "euro": "Euro",
+  "dollar américain": "US Dollar",
+  "Marocain": "Moroccan Dirham",
+  "dollar canadien": "Canadian Dollar"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "eslint-config-tekru",
+  "main": "index.js",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "eslint-config-prettier": "latest",
+    "eslint-config-turbo": "latest",
+    "eslint-plugin-react": "latest",
+    "typescript": "^5.1.6"
+  }
+}

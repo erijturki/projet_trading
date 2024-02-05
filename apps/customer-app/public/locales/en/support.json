@@ -1,0 +1,67 @@
+{
+  "summary_tickets": "Summary of tickets",
+  "open_ticket": "Open a ticket",
+  "my_tickets": "My tickets",
+  "research": "Search...",
+  "subject": "Subject",
+  "priority": "Priority",
+  "requested_closing_date": "requested closing date",
+  "upload_attachment": "Import your attachment",
+  "ticket_content": "Ticket content",
+  "products": "Products",
+  "business_unit": "Business unit",
+  "tags": "Tags",
+  "choose_tags": "Choose and/or create a tag",
+  "in_copy_email": "E-mail in copy",
+
+  "ticket_msg": {
+    "reply_to": "Reply to",
+    "title_success": "Submission validated",
+    "msg_success": "Your submission information is confirmed, see you soon.",
+    "title_failure": "Oops, it's broken",
+    "msg_failure": "There was a problem processing your request, please try again later. Our technical team is notified and will look into the problem. 🤥"
+  },
+  "submit_res_msg": {
+    "error_title": "Error",
+    "error_msg": "Oops! an error occurs while submitting the response 🤥"
+  },
+  "submit_estimation_msg": {
+    "success_title": "Success",
+    "success_msg": "The response on the proposed estimate is saved successfully"
+  },
+  "ticketId": "Ticket id",
+  "edit_ticket": "Edit a ticket",
+  "last_tickets": "Last Tickets",
+  "solution_proposed": "This response is proposed as a solution",
+  "attachment": "Attachment",
+  "attachment_placeholder": "Import your attachment",
+  "title_error_create_ticket": "Warning !",
+  "msg_error_create_ticket": "An error occurred while saving your attachment but the ticket is created.",
+  "error_title_saving_attachment": "Error !",
+  "error_message_saving_attachment": "An error occurred while saving your ticket, please try again later.",
+  "title_error_update_ticket": "Oops!",
+  "msg_error_update_ticket": "An error occurred while editing the ticket, please try again later.",
+  "title_success_create_update_ticket": "Success",
+  "msg_success_create_ticket": "ticket creation is done successfully",
+  "msg_success_update_ticket": "the modification of the ticket is done successfully",
+  "list_tickets": "List of tickets",
+  "add_response": "Add a response",
+  "canceled_ticket": "The ticket is canceled",
+  "closed_ticket": "The ticket is closed",
+  "all_tickets": "All tickets",
+  "ticket_deleted_title": "Deleted ticket",
+  "ticket_deleted_desc": "The ticket has been successfully deleted",
+  "delete_ticket": "Delete the ticket",
+  "delete_ticket_?": "Are you sure you want to delete the ticket?",
+  "create_ticket_?": "Are you sure you want to create a new ticket?",
+  "estimation_proposed": "We estimate that the work requested will take ",
+  "estimation_proposed_msg": "We estimate that the work requested will take {{time}}",
+  "do_you_confirm": "Do you confirm ?",
+  "access_error": "Access to this service is restricted and not available to you. Thank you to try to contact the administrator",
+  "no_contract": "You don't have active contract.  try to contact the administrator",
+  "ticket_priority": {
+    "Faible": "Low",
+    "Moyenne": "Medium",
+    "Forte": "High"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "slugs": {
+    "ticket-assign-to-you": "Le ticket {{ticketId}} de {{customerName}} est assigné à vous",
+    "customer-responded-to-ticket": "{{customerFullName}} a répondu {{content}} concernant le ticket {{ticketId}}",
+    "customer-canceled-ticket": "{{customerFullName}} a annulé le ticket {{ticketId}}",
+    "customer-accepted-proposed-estimation": "{{customerFullName}} a accepté l'estimation proposé du ticket {{ticketId}}",
+    "customer-refused-proposed-estimation": "{{customerFullName}} a refusé l'estimation proposé du ticket {{ticketId}}",
+    "customer-accepted-proposed-solution": "{{customerFullName}} a accepté la solution proposé du ticket {{ticketId}}",
+    "customer-refused-proposed-solution": "{{customerFullName}} a refusé la solution proposé du ticket {{ticketId}}",
+    "customer-created-ticket": "{{customerFullName}} a créé le ticket {{ticketId}} {{subject}}",
+    "customer-removed-ticket": "{{customerFullName}} a supprimé le ticket {{ticketId}}",
+    "customer-added-rating": "{{customerFullName}} a noté {{rating}} le ticket {{ticketId}}",
+    "ticket-is-closed-cron": "Le ticket {{ticketId}} est fermé automatiquement",
+    "ticket-assign-to-you-isEstimated": "Le ticket {{ticketId}} est estimé  : {{estimationValue}}"
+  },
+  "you_have_N_ticket_unseen_zero": "Aucune nouvelle notification",
+  "you_have_N_ticket_unseen_one": "1 notification non lue",
+  "you_have_N_ticket_unseen_other": "{{count}} nouvelles notifications",
+  "read_all": "Marquer tout comme vu"
+}

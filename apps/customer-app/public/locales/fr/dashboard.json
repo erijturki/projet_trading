@@ -1,0 +1,32 @@
+{
+  "monthly_ticket_count_per_status": "Nombre de ticket mensuel par statut",
+  "monthly_open_closed_tickets_per_products": "Tickets mensuels ouverts et clôturés par produit",
+  "tickets_of_the_week": "Tickets à clôturer cette semaine",
+  "this_year": "Cette année",
+  "last_year": "L'année précédente",
+  "this_week": "Tickets de la semaine",
+  "hour_one": "Heure",
+  "hour_other": "Heures",
+  "tickets": "Tickets",
+  "monthly_average_procssing_time": "Temps moyen mensuel de traitement",
+  "see_more": "Voir plus",
+  "info_no_tickets": "Pas de ticket pour cette semaine",
+  "slide": {
+    "title_one": "Un dashboard unique",
+    "title_two": "Un dashboard unique",
+    "title_three": "Un dashboard unique",
+    "desc_one": "Vivamus ante urna, suscipit condimentum bibendum eu, malesuada vitae nisl. Sed viverra nisi id lacus tincidunt hendrerit.",
+    "desc_two": "Vivamus ante urna, suscipit condimentum bibendum eu, malesuada vitae nisl. Sed viverra nisi id lacus tincidunt hendrerit.",
+    "desc_three": "Vivamus ante urna, suscipit condimentum bibendum eu, malesuada vitae nisl. Sed viverra nisi id lacus tincidunt hendrerit."
+  },
+  "open_tickets": "Tickets ouverts",
+  "closed_tickets": "Tickets clôturés",
+  "start_date": "Date de début",
+  "end_date": "Date de fin",
+  "in_seconds": " En secondes",
+  "in_hours": " En heures",
+  "in_days": " En jours",
+  "sum_estimation_values": "Le temps de travail cumulé",
+  "info-estimation_value_one": "* Data de 1 ticket",
+  "info-estimation_value_other": "* Data de {{count}} tickets"
+}

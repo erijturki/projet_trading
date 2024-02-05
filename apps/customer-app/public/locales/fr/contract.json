@@ -1,0 +1,43 @@
+{
+  "contract_details": "Contrats",
+  "start_date": "Date de début",
+  "end_date": "Date de fin",
+  "last_update": "Dernière màj.",
+  "total_value": "Valeur total",
+  "contract_items": "Éléments du contrat",
+  "renewal_history": "Historique des renouvellements",
+  "new_contract_created": "Un nouveau contrat est créé",
+  "contract_renewed": "Le contrat est renouvelé",
+  "by": "par",
+  "business_unit": "Business Unit",
+  "type": "Type",
+  "expiredMsg": "Attention ! Votre contrat est expiré, priére de contacter l'administrateur du vente au ",
+  "inactifMsg": "Attention ! Votre contrat est inactif, priére de contacter l'administrateur du vente au ",
+
+  "types": {
+    "package": "Forfait",
+    "credit": "Crédit"
+  },
+  "status": {
+    "expired": "Expiré",
+    "active": "Actif",
+    "blocked": "Bloqué",
+    "inactive": "Inactif"
+  },
+  "quantity": "Quantité",
+  "unit_price": "Prix unitaire",
+  "total_amount": "Valeur total",
+  "block_reason": "Raison du blockage",
+  "blocked_msg": "Votre contrat est bloqué prière de contacter l'Administrateur de vente au ",
+  "attention": "Attention !",
+  "title": "Titre",
+  "currency": "Devise",
+  "start": "Début",
+  "end": "Fin",
+  "last_edit": "Dérniére modification",
+  "_status": "Statut",
+  "pagination_start": "Affichage de",
+  "pagination_end": "à",
+  "on": "sur",
+  "element": "enregistrement"
+}

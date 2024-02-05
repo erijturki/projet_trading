@@ -1,0 +1,9 @@
+{
+  "title": "List of invalid emails",
+  "title_description": "Emails not converted into tickets.",
+  "subject": "Subject",
+  "content": "Content",
+  "reason": "Reason",
+  "sender_email": "Sender email",
+  "emails_in_copy": "Email en cc"
+}

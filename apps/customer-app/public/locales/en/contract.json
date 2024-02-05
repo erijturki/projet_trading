@@ -1,0 +1,43 @@
+{
+  "contract_details": "Contracts",
+  "start_date": "Start date",
+  "end_date": "End date",
+  "last_update": "Last update",
+  "total_value": "Total value",
+  "contract_items": "Contract items",
+  "renewal_history": "Renewal history",
+  "new_contract_created": "A new contract is created",
+  "contract_renewed": "The contract is renewed",
+  "by": "by",
+  "business_unit": "Business Unit",
+  "type": "Type",
+  "expiredMsg": "Attention ! Your contract has expired please contact the sales administrator at ",
+  "inactifMsg": "Attention ! Your contract is disabled please contact the sales administrator at ",
+
+  "types": {
+    "package": "Package",
+    "credit": "Credit"
+  },
+  "status": {
+    "expired": "Expired",
+    "active": "Active",
+    "blocked": "Blocked",
+    "inactive": "Inactive"
+  },
+  "quantity": "Quantity",
+  "unit_price": "Unit price",
+  "total_amount": "Total value",
+  "block_reason": "Reason for blocking",
+  "blocked_msg": "Your contract is blocked please contact the Sales Administrator at ",
+  "attention": "Attention!",
+  "title": "Title",
+  "currency": "Currency",
+  "start": "Start",
+  "end": "End",
+  "last_edit": "Last modification",
+  "_status": "Status",
+  "pagination_start": "Display from",
+  "pagination_end": "to",
+  "on": "on",
+  "element": "record"
+}

@@ -1,0 +1,57 @@
+type EmailTemplate {
+  id: ID!
+  slug: String!
+  isActive: Boolean!
+  variables: [EmailTemplateVariable]!
+  category: EmailTemplateCategory!
+  contents: [EmailTemplateContent]!
+}
+type EmailTemplateContent {
+  id: ID!
+  # Formatted as i18n, ex. fr_FR
+  language: Language!
+  subject: String!
+  body: String!
+  fromName: String
+  # If true, the email will not support HTML
+  isPlainText: Boolean
+}
+type EmailTemplateCategory {
+  id: ID!
+  name: String!
+}
+type EmailTemplateVariable {
+  name: String!
+  description: String
+}
+type EmailTemplateGlobalVariable {
+  name: String!
+  value: String
+  description: String
+}
+input TemplateContentInput {
+  emailTemplateSlug: String!
+  language: Language!
+  subject: String!
+  body: String!
+  fromName: String
+  isPlainText: Boolean
+}
+
+extend type Query {
+  emailTemplates(categoryId: ID): [EmailTemplate!]
+    @hasAccess(slug: "email-templates", scopes: ["view"])
+  emailTemplate(id: ID!): EmailTemplate!
+    @hasAccess(slug: "email-templates", scopes: ["view"])
+  emailTemplatesCategories: [EmailTemplateCategory!]
+    @hasAccess(slug: "email-templates", scopes: ["view"])
+  emailTemplateGlobalVariables: [EmailTemplateGlobalVariable!]!
+    @hasAccess(slug: "email-templates", scopes: ["view"])
+}
+
+extend type Mutation {
+  toggleEmailTemplateStatus(templateSlug: String!): EmailTemplate
+    @hasAccess(slug: "email-templates", scopes: ["edit"])
+  emailTemplateContent(data: TemplateContentInput!): EmailTemplateContent
+    @hasAccess(slug: "email-templates", scopes: ["edit"])
+}

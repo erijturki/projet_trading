@@ -1,0 +1,101 @@
+import nodemailer from "nodemailer";
+import handlebars from "express-handlebars";
+import hbs from "nodemailer-express-handlebars";
+import i18nHelper from "@exiry/utils/i18n.utils";
+import { getOptions } from "@exiry/utils/options.utils";
+import path from "path";
+
+export async function emailService(): Promise<void> {
+  // Initialize the email service
+  if (!global.services) global.services = {};
+  global.services.email = null;
+
+  logger.info("Starting email services...");
+  logger.info("Email host: " + config.email.host + ":" + config.email.port);
+
+  // Creat the mail transporter
+  const mailConfig = {
+    host: config.email.host,
+    port: config.email.port,
+    secure: config.email.secure,
+    requireTLS: config.email.require_TLS,
+    auth: {
+      user: config.email.username,
+      pass: config.email.password,
+    },
+    tls: {
+      ciphers: "SSLv3",
+      rejectUnauthorized: false,
+    },
+  };
+
+  const transporter = nodemailer.createTransport(mailConfig);
+
+  // Verify the transport connection
+  const verify = await transporter.verify();
+  if (!verify) {
+    throw new Error("Email transporter");
+  }
+
+  const [defaultAddress, defaultSenderName, subjectPrefix] = await getOptions(
+    "email_default_address",
+    "email_default_sender_name",
+    "email_subject_prefix"
+  );
+
+  // Get the Handlebars option
+  const layoutsDir = path.join(
+    __dirname,
+    "../../../../",
+    "assets/templates/emails"
+  );
+  const viewEngine = handlebars.create({
+    extname: ".hbs",
+    partialsDir: path.join(layoutsDir, "/partials"),
+    layoutsDir,
+    helpers: {
+      translate: i18nHelper.__,
+      t: i18nHelper.__,
+      greeting: (name: string): string => {
+        const hours = new Date().getHours();
+        const prefix = hours >= 6 && hours < 18 ? "Hello_DAY" : "HELLO_NIGHT";
+        return i18nHelper.__(prefix) + " " + name;
+      },
+      currentYear: () => new Date().getFullYear(),
+    },
+  });
+
+  // Add the handlebars compiler as a transport middleware
+  transporter.use(
+    "compile",
+    hbs({
+      viewEngine,
+      viewPath: layoutsDir,
+    })
+  );
+
+  // Utilities
+  const _subject = (str: string) => {
+    if (!str) return i18nHelper.__("No subject");
+    const prefix = subjectPrefix ? subjectPrefix + " | " : "";
+    return prefix + i18nHelper.__(str);
+  };
+
+  global.services.email = transporter;
+
+  global.services.email.send = (email) => {
+    const options = {
+      ...email,
+      from: email.from || defaultAddress,
+      subject: _subject(email.subject),
+    };
+
+    if (!email.from) {
+      email.from = defaultSenderName + " <" + defaultAddress + ">";
+    }
+
+    return transporter.sendMail(options);
+  };
+
+  logger.info("Mail service: OK.\n");
+}

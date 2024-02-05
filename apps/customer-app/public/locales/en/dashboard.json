@@ -1,0 +1,32 @@
+{
+  "monthly_ticket_count_per_status": "Number of monthly tickets by status",
+  "monthly_open_closed_tickets_per_products": "Monthly open and closed tickets per product",
+  "tickets_of_the_week": "Tickets to be closed this week",
+  "this_year": "This year",
+  "last_year": "The previous year",
+  "this_week": "Tickets of the week",
+  "open_tickets": "Open tickets",
+  "closed_tickets": "Closed tickets",
+  "hour_one": "Hour",
+  "hour_other": "Hours",
+  "tickets": "Tickets",
+  "monthly_average_procssing_time": "Monthly average processing time",
+  "see_more": "See more",
+  "info_no_tickets": "No tickets for this week",
+  "slide": {
+    "title_one": "A single dashboard",
+    "title_two": "A unique dashboard",
+    "title_three": "A unique dashboard",
+    "desc_one": "Vivamus ante urna, suscipit condimentum bibendum eu, malesuada vitae nisl. Sed viverra nisi id lacus tincidunt hendrerit.",
+    "desc_two": "Vivamus ante urna, suscipit condimentum bibendum eu, malesuada vitae nisl. Sed viverra nisi id lacus tincidunt hendrerit.",
+    "desc_three": "Vivamus ante urna, suscipit condimentum bibendum eu, malesuada vitae nisl. Sed viverra nisi id lacus tincidunt hendrerit."
+  },
+  "start_date": "Start date",
+  "end_date": "End date",
+  "in_seconds": "In seconds",
+  "in_hours": "In hours",
+  "in_days": "In days",
+  "sum_estimation_values": "Accumulated working time",
+  "info-estimation_value_one": "* Data of 1 ticket",
+  "info-estimation_value_other": "* Data of {{count}} tickets"
+}

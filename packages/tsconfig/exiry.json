@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "display": "Exiry",
+  "extends": "./base.json",
+  "compilerOptions": {
+    "target": "es6",
+    "module": "node16",
+    "allowJs": true,
+    "noEmit": true
+  },
+  "exclude": ["node_modules"]
+}

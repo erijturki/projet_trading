@@ -1,0 +1,20 @@
+.root {
+  transition: background 200ms ease;
+  & > div > div {
+    height: 4rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .root {
+    & > div > div {
+      transition: height 200ms ease;
+      height: 5rem;
+    }
+    &:global(.scrolled) {
+      & > div > div {
+        height: 4rem;
+      }
+    }
+  }
+}

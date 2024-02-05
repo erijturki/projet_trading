@@ -1,0 +1,29 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true,
+    "source.organizeImports": true
+  },
+  "editor.tabSize": 2,
+  // Add those two lines:
+  "editor.formatOnSave": true, // Tell VSCode to format files on save
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "cSpell.words": [
+    "Calendly",
+    "clsx",
+    "Embla",
+    "exiry",
+    "gssp",
+    "gtag",
+    "Jamy",
+    "Mailchimp",
+    "Mantine",
+    "tabler",
+    "tekru",
+    "WMUD"
+  ], // Tell VSCode to use Prettier as default file formatter
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true,
+  "[dockerfile]": {
+    "editor.defaultFormatter": "ms-azuretools.vscode-docker"
+  }
+}

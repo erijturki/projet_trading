@@ -1,0 +1,49 @@
+{
+  "title": "Gestion des devises",
+  "unblock": "Débloquer",
+  "block": "Bloquer",
+  "blocked": "Bloquée",
+  "currencies": "Devises",
+  "currencies_list": "La liste des devises",
+  "symbol": "Symbole",
+  "decimals": "Décimale",
+  "exchange_rate": "Taux de change",
+  "update_currencies_exchange_rates": "Modifier les taux de change",
+  "name": "Nom",
+  "update_currency": "Mise à jour de devise",
+  "create_currency": "Ajouter une devise",
+  "validation": {
+    "delete_currency": "Êtes-vous sûr de vouloir supprimer cette devise",
+    "delete_currency_desc": "En supprimant cette devise, vous ne pouvez plus revenir en arrière.",
+    "unblock": "Êtes-vous sûr de vouloir débloquer cette devise",
+    "unblock_desc": "En débloquant cette devise, vous pouvez dorénavant l'utiliser.",
+    "block": "Êtes-vous sûr de vouloir bloquer cette devise",
+    "block_desc": "En bloquant cette devise, vous ne pouvez plus l'utiliser ."
+  },
+  "error": {
+    "create": "Erreur lors de la création de La devise",
+    "update": "Erreur lors de la mise à jour de La devise",
+    "updated": "Erreur lors de la mise à jour des taux de change des devises",
+    "delete": "Erreur lors de la suppression  de La devise",
+    "unblock": "Erreur lors du débloquage de devise",
+    "block": "Erreur lors du bloquage de devise"
+  },
+
+  "success": {
+    "create": "La devise est créé avec succès",
+    "update": "La devise est mise à jour",
+    "updated": "Le taux de change des devises est mise à jour",
+    "delete": "La devise est supprimé avec succès",
+    "unblock": "La devise est débloquée avec succès",
+    "block": "La devise est bloquée avec succès"
+  },
+  "tabs": {
+    "list": "Liste",
+    "exchange_rate": "Taux de change"
+  },
+  "Dinar Tunisien": "Dinar Tunisien",
+  "euro": "Euro",
+  "dollar américain": "Dollar américain",
+  "Marocain": "Dirham marocain",
+  "dollar canadien": "Dollar canadien"
+}

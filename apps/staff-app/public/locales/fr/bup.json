@@ -1,0 +1,41 @@
+{
+  "business_unit": "Catégorie",
+  "business_unit_other": "Catégories",
+  "business_unit_list": "Liste des Catégories",
+  "product_count": "Nombre de produits",
+  "name": "Nom",
+  "email": "E-mail",
+  "update_bu": "Modifier la catégorie",
+  "support_product": "Produit",
+  "support_product_list": "Liste  des produits",
+  "last_updated_at": "Dernière modification",
+  "product": "Produit",
+  "product_other": "Produits",
+  "n_product": "{{count}} produit",
+  "n_product_other": "{{count}} produits",
+  "translatedTo": "Traduite à",
+  "slug": "Identifiant unique",
+  "update_business_unit": "Mise à jour du catégorie",
+  "create_business_unit": "Créer une nouvelle  catégorie",
+  "update_support_product": "Mise à jour du  produit",
+  "create_support_product": "Créer un nouveau  produit",
+  "must-be-valid-slug": "Ce champs doit être minuscule, commençant par un numéro ou une lettre, sans caractères spéciaux ni espace.",
+  "validation": {
+    "delete_support_product": "Etes-vous sûr de vouloir supprimer ce  produit",
+    "delete_support_product_desc": "En supprimant ce  produit, vous ne pouvez plus revenir en arrière.",
+    "delete_business_unit": "Etes-vous sûr de vouloir supprimer cette  catégorie",
+    "delete_business_unit_desc": "En supprimant ce  catégorie, vous ne pouvez plus revenir en arrière."
+  },
+  "error": {
+    "create": "Erreur lors de la création de {{name}}",
+    "update": "Erreur lors de la mise à jour de {{name}}",
+    "deleteBu": "Erreur lors de la suppression du catégorie  ",
+    "deleteSup": "Erreur lors de la suppression du produit "
+  },
+  "success": {
+    "create": "Ce {{name}} est créé avec succès",
+    "update": "Ce {{name}} est mise à jour",
+    "deleteBu": " La catégorie Unit est supprimé avec succès",
+    "deleteSup": "Le  produit est supprimé avec succès"
+  }
+}

@@ -1,0 +1,45 @@
+FROM node:18-alpine AS builder
+
+WORKDIR /usr/src/app
+
+COPY package*.json ./
+
+RUN yarn install --only=development
+
+COPY . .
+
+RUN yarn build
+
+FROM node:18-alpine
+
+WORKDIR /usr/src/app
+
+COPY package*.json ./
+
+RUN yarn install --only=production
+
+COPY --from=builder /usr/src/app/build ./
+
+USER node
+
+ENV NODE_ENV=production
+ENV NODE_ENV_PORT=8885
+ENV NODE_ENV_JWT_SECRET=
+ENV NODE_ENV_SQL_DB_USER=root
+ENV NODE_ENV_SQL_DB_PWD=
+ENV NODE_ENV_SQL_DB_NAME=exiry
+ENV NODE_ENV_SQL_DB_PORT=3306
+ENV NODE_ENV_SQL_DB_HOST=localhost
+ENV NODE_ENV_SQL_DB_PREFIX=tbl_
+ENV NODE_ENV_EMAIL_HOST=
+ENV NODE_ENV_EMAIL_SECURE=
+ENV NODE_ENV_EMAIL_REQUIRE_TLS=
+ENV NODE_ENV_EMAIL_PORT=
+ENV NODE_ENV_EMAIL_USER=
+ENV NODE_ENV_EMAIL_PWD=
+ENV NODE_ENV_URL_FRONTEND_CUSTOMER=
+ENV NODE_ENV_URL_FRONTEND_STAFF=
+ENV NODE_ENV_URL_SERVER=
+ENV AZURE_STORAGE_CONNECTION_STRING=
+
+CMD ["node", "-r", "source-map-support/register", "index.js"]

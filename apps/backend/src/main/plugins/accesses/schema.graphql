@@ -1,0 +1,85 @@
+extend type User {
+  role: Role
+}
+
+type Role implements Node {
+  id: ID!
+  name: String!
+  isDisabled: Boolean
+  canBeDeleted: Boolean
+  scopesGroups: [ScopeGroup!]!
+}
+
+type Scope {
+  id: ID!
+  slug: String!
+  nameFr: String
+  nameEn: String
+  granted: Boolean
+  group: ScopeGroup!
+}
+
+type ScopeGroup implements Node {
+  id: ID!
+  name: String!
+  slug: String!
+  scopes: [Scope!]!
+}
+
+input RoleInput {
+  id: ID!
+  name: String
+}
+
+input RolesFilters {
+  id: [Int!]
+}
+
+input RolesOrderBy {
+  id: Sort
+  name: Sort
+  createdAt: Sort
+  updatedAt: Sort
+}
+
+extend type Query {
+  roles(
+    search: String
+    filters: RolesFilters
+    pagination: PaginationOffset
+    orderBy: RolesOrderBy
+  ): Nodes! @hasAccess(slug: "permissions", scopes: ["view"], all: true)
+  scopes(roleId: ID!): [ScopeGroup!]!
+    @hasAccess(slug: "permissions", scopes: ["view"])
+}
+
+extend type Mutation {
+  """
+  Update a privilege for a Role and a slug
+  """
+  toggleScopeWithRoleId(roleId: ID!, scopeId: ID!): Scope!
+    @hasAccess(slug: "permissions", scopes: ["edit"])
+
+  grantAllScopesToRoleId(roleId: ID!): Void
+  # @hasAccess(slug: "permissions", scopes: ["edit"])
+  denyAllScopesToRoleId(roleId: ID!): Void
+    @hasAccess(slug: "permissions", scopes: ["edit"])
+  """
+  Create a new Role
+  """
+  createRole(name: String!): Role
+    @hasAccess(slug: "permissions", scopes: ["create"])
+  """
+  Update a Role
+  """
+  updateRole(data: RoleInput!): Role
+    @hasAccess(slug: "permissions", scopes: ["edit"])
+  """
+  Delete a Role,
+  this mutation will remove all privileges of the role
+  and will set the RoleID of the delete role users
+  to the default role (see options.default_role)
+  """
+  deleteRole(id: ID!): Role @hasAccess(slug: "permissions", scopes: ["delete"])
+  syncScopes: [String]
+}

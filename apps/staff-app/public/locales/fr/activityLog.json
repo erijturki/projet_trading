@@ -1,0 +1,10 @@
+{
+  "description": "Description",
+  "userName": "Nom d'utilisateur",
+  "email": "Email",
+  "createdAt": "Créé à",
+  "log": "Journal",
+  "activity_log": "Journal d'activité",
+  "activity_log_date": "Date de l'activité",
+  "date": "Date"
+}

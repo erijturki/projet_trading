@@ -1,0 +1,196 @@
+<html class="no-js" lang="">
+
+  <head>
+    <meta charset="utf-8" />
+    <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      /* Common invoice styles. These styles will work in a browser or using the
+      HTML to PDF anvil endpoint. */ body { font-size: 16px; } table { width:
+      100%; border-collapse: collapse; } table tr td { padding: 0; } table tr
+      td:last-child { text-align: right; } .bold { font-weight: bold; } .right {
+      text-align: right; } .large { font-size: 1.75em; } .total { font-weight:
+      bold; color: #fb7578; } .logo-container { margin: 20px 0 50px 0; }
+      .invoice-info-container { font-size: 0.875em; } .invoice-info-container td
+      { padding: 4px 0; } .client-name { font-size: 1.5em; margin-bottom: 10px;
+      } .line-items-container { margin: 70px 0; font-size: 0.875em; }
+      .line-items-container th { text-align: left; color: #999; border-bottom:
+      2px solid #ddd; padding: 10px 0 15px 0; font-size: 0.75em; text-transform:
+      uppercase; } .line-items-container th:last-child { text-align: right; }
+      .line-items-container td { padding: 4px 0; } .line-items-container tbody
+      tr:first-child td { padding-top: 25px ; margin-left: 25px ; }
+      .line-items-container.has-bottom-border tbody tr:last-child td {
+      padding-bottom: 25px; border-bottom: 2px solid #ddd;}
+      .line-items-container th.heading-description { width: 225px; }
+      .line-items-container.has-bottom-border { margin-bottom: 0; }
+      .line-items-container th.heading-boolean { width: 250px; }
+      .line-items-container th.heading-number { text-align: right; width: 250px;
+      } . .payment-info { width: 38%; font-size: 0.75em; line-height: 1.5; }
+      .footer { margin-top: 100px; } .footer-thanks { font-size: 1.125em; }
+      .footer-thanks img { display: inline-block; position: relative; top: 1px;
+      width: 16px; margin-right: 4px; } .footer-info { float: right; margin-top:
+      5px; font-size: 0.75em; color: #ccc; } .footer-info span { padding: 0 5px;
+      color: black; } .footer-info span:last-child { padding-right: 0; }
+      .page-container { display: none; }
+    </style>
+    <style>
+      /* The styles here for use when generating a PDF invoice with the HTML
+      code. * Set up a repeating page counter * Place the .footer-info in the
+      last page's footer */ .footer { margin-top: 30px; font-size: 16px }
+      .footer-info { float: none; position: running(footer); margin-top: -25px;
+      } .page-container { display: block; position: running(pageContainer);
+      margin-top: -25px; font-size: 12px; text-align: right; color: #999; }
+      .page-container .page::after { content: counter(page); } .page-container
+      .pages::after { content: counter(pages); } @page { @bottom-right {
+      content: element(pageContainer); } @bottom-left { content:
+      element(footer); } }
+    </style>
+  </head>
+
+  <body>
+    <div class="web-container">
+      <div class="page-container">
+        Page
+        <span class="page"></span>
+        of
+        <span class="pages"></span>
+      </div>
+
+      <div class="logo-container">
+        <img
+          style="height: 30px; width: 116px;"
+          src="data:image/png;base64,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"
+        />
+
+      </div>
+
+      <table class="invoice-info-container">
+        <tr>
+          <td rowspan="2">
+            <div class="client-name">{{name}}</div>
+            {{description}}
+            <div>
+              Duration:
+              <strong>{{startDate}} / {{endDate}}</strong>
+            </div>
+            <div>
+              Total value :
+              <strong>{{value}}</strong>
+            </div>
+           
+            <div>
+              Actif :
+              {{#if isActive}}
+                <strong> Yes</strong>
+              {{else}}
+                <strong> No</strong>
+              {{/if}}
+
+            </div>
+
+            <div>
+              Blocked :
+              {{#if isBlocked}}
+                <strong> Yes</strong>
+              {{else}}
+                <strong> No</strong>
+              {{/if}}
+
+            </div>
+
+          </td>
+
+          <td>
+            <strong>Client</strong>
+            <div>
+              {{customer.name}}
+            </div>
+            <div>
+              {{customer.zip}}
+              {{customer.street}}
+              {{customer.city}}
+              {{customer.state}}
+            </div>
+            <div>
+              {{customer.phoneNumber}}
+            </div>
+          </td>
+        </tr>
+      </table>
+
+      <table class="line-items-container">
+        <thead>
+          <tr>
+            <th class="heading-description">Libelle</th>
+            <th class="heading-description">Business Unit</th>
+            <th class="heading-description">Type</th>
+            <th class="heading-description">Quantity</th>
+            <th class="heading-description">Unit price</th>
+            <th class="heading-description">Total</th>
+            <th class="heading-description">Purchase cost</th>
+            <th class="heading-description">Margin in %</th>
+            <th class="heading-description">Margin amount</th>
+            <th class="heading-description">Actif</th>
+            <th class="heading-description">Blocked</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each contractItems}}
+            <tr>
+              <td>{{libelle}}</td>
+              <td>{{businessUnit.name}}</td>
+              <td>
+                {{#when type "eq" 1}}
+                  credit
+                {{else}}
+                  Package
+                {{/when}}
+              </td>
+              <td>{{qte}}</td>
+              <td>{{unitPrice}}</td>
+              <td>{{totalAmount}}</td>
+              <td>{{purchaseCost}}</td>
+              <td>{{percentageMargin}}</td>
+              <td>{{amountMargin}}</td>
+
+              
+              <td>
+                {{#if isActive}}
+                  <strong> Yes</strong>
+                {{else}}
+                  <strong> No</strong>
+                {{/if}}</td>
+              <td>
+                {{#if isBlocked}}
+                  <strong> Yes</strong>
+                {{else}}
+                  <strong> No</strong>
+                {{/if}}</td>
+            </tr>
+          {{/each}}
+
+        </tbody>
+      </table>
+
+      <table class="line-items-container has-bottom-border">
+        <thead>
+          <tr>
+            <th></th>
+
+            <th>Total value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="payment-info">
+       
+
+            <td class="large total">{{value}} {{currency.symbol}}</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </div>
+  </body>
+
+</html>

@@ -1,0 +1,24 @@
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": true,
+    "source.organizeImports": true
+  },
+  // Add those two lines:
+  "editor.formatOnSave": true, // Tell VSCode to format files on save
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "cSpell.words": [
+    "Calendly",
+    "clsx",
+    "Embla",
+    "exiry",
+    "gssp",
+    "gtag",
+    "Jamy",
+    "Mailchimp",
+    "Mantine",
+    "tekru",
+    "WMUD"
+  ], // Tell VSCode to use Prettier as default file formatter
+  "typescript.tsdk": "node_modules\\typescript\\lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}

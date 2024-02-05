@@ -1,0 +1,44 @@
+{
+  "business_unit": "Category",
+  "business_unit_list": "List of categories",
+  "product_count": "Number of products",
+  "name": "Name",
+  "email": "E-mail",
+  "update_bu": "Modify a category",
+  "support_product": "Product ",
+  "support_product_list": "List of products ",
+  "last_updated_at": "Last modification",
+  "product": "Product",
+  "product_other": "Products",
+  "n_product": "{{count}} product",
+  "translatedTo": "Translated to",
+  "slug": "Unique identifier",
+  "update_business_unit": "Category update",
+  "create_business_unit": "Create a new Category",
+  "update_support_product": "Product Update",
+  "create_support_product": "Create new product",
+  "must-be-valid-slug": "This field must be lowercase, starting with a number or a letter, without special characters or spaces.",
+  "validation": {
+    "delete_support_product": "Are you sure you want to delete this product ",
+    "delete_support_product_desc": "By deleting this product , you cannot go back.",
+    "delete_business_unit": "Are you sure you want to delete this category",
+    "delete_business_unit_desc": "By deleting this category, you cannot go back."
+  },
+  "error": {
+    "create": "Error while creating {{name}}",
+    "update": "Error while updating {{name}}",
+    "deleteBu": "Error when deleting the category",
+    "deleteSup": "Error removing product "
+  },
+  "success": {
+    "create": "This {{name}} is created successfully",
+    "update": "This {{name}} is updated",
+    "deleteBu": "This category is successfully deleted",
+    "deleteSup": "This product is removed successfully"
+  },
+  "business_unit_one": "category",
+  "business_unit_other": "categories",
+  "product_one": "Product",
+  "n_product_one": "{{count}} product",
+  "n_product_other": "{{count}} products"
+}

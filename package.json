@@ -1,0 +1,28 @@
+{
+  "name": "support-kru",
+  "private": true,
+  "version": "0.1.0-beta",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev --parallel",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,md}\""
+  },
+  "repository": "git@gitlab.tekru.net:tekru/ditra-v2.git",
+  "author": "Kharrat M. <kharrat.m@tekru.net>",
+  "packageManager": "yarn@1.22.19",
+  "devDependencies": {
+    "eslint": "^8.44.0",
+    "eslint-config-tekru": "*",
+    "prettier": "^3.0.0",
+    "turbo": "^1.10.12",
+    "typescript": "^5.1.6"
+  }
+}

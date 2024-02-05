@@ -1,0 +1,24 @@
+stages:
+  - deploy
+
+deploy:
+  image: alpine:latest
+  stage: deploy
+  tags:
+    - deployment
+  script:
+    - chmod og=$SERVER_KEY
+    - echo $SERVER_KEY
+    - apk update && apk add openssh-client
+    - ssh -i $SERVER_KEY -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "ls"
+    - ssh -i $SERVER_KEY -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "cd ./httpdocs"
+    - ssh -i $SERVER_KEY -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "git pull"
+    - ssh -i $SERVER_KEY -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "/opt/plesk/node/20/bin/yarn install"
+    - ssh -i $SERVER_KEY -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "/opt/plesk/node/20/bin/yarn build"
+    - ssh -i $SERVER_KEY -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "/opt/plesk/node/20/bin/node ./apps/backend/build/index.js"
+    - ssh -i $SERVER_KEY -o StrictHostKeyChecking=no $SERVER_USER@$SERVER_IP "/opt/plesk/node/20/bin/node ./apps/staff/index.js"
+  environment:
+    name: production
+    url: https://intranet.tekru.net/
+  only:
+    - main

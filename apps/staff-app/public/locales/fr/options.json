@@ -1,0 +1,65 @@
+{
+  "units": {
+    "day": "Jour",
+    "day_other": "Jours",
+    "hour": "Heure",
+    "hour_other": "Heures",
+    "week": "Semaine",
+    "week_other": "Semaines"
+  },
+  "groups": {
+    "general": "Général",
+    "email": "Email",
+    "file-storage": "Fichiers",
+    "Ticket": "Ticket",
+    "Ticket_desc": "Administrer les valeurs de métier de la plateforme ",
+    "users": "Utilisateurs",
+    "imap_Config": "Serveur d'emails",
+    "logo": "Logo"
+  },
+  "i": {
+    "email_default_address": "Adresse email par défaut",
+    "email_default_sender_name": "Nom de l'expéditeur par défaut",
+    "email_subject_prefix": "Prefixe sur les sujets",
+    "platform_support_email": "Email de support",
+    "platform_default_signature": "Signature par défaut des emails",
+    "azure-storage-connection-string": "Clé de connexion Azure Blob",
+    "storage-type": "Type de stockage",
+    "upload-folder": "Destination de téléversement",
+    "allowed-upload-types": "Types de fichiers autorisés",
+    "max-upload-file-size": "La taille maximale de téléversement (Megabytes)",
+    "days-before-closing-unsigned-tickets": "Nombre de jour pour la clôture des tickets",
+    "days-notify-contact-ticket-closing-by-cron": "Nombre de jour pour notifier le contact client avant la clôture automatique de son ticket",
+    "exchangeRate": "Taux de change",
+    "estimation-tries": "Essai maximale d'estimation",
+    "estimation-tries_desc": "Nombre maximal de tentatives d'estimation avant la fermeture automatique du ticket.",
+    "default_language": "Langue par défaut",
+    "default_role": "Rôle par défaut",
+    "ignore_not_found_email_on_forget_password": "Ignorer l'email non trouvé lors de l'oublie du mot de passe",
+    "ignore_not_found_email_on_forget_password_desc": "Notifier l'utilisateur que l'email existe au platforme lors de l'oublie du mot de passe",
+    "require_email_validation_to_login": "Exiger la validation de l'email pour se connecter",
+    "require_email_validation_to_login_desc": "Demander la validation de l'email lors de la connexion au plateforme",
+    "session_lifespan": "Durée de vie de la session",
+    "reset_passkey_lifespan": "Durée de vie de la clé de mot de passe oublié",
+    "use_email_validation": "Demander la validation de l'email",
+    "use_email_validation_desc": "Demander la validation de l'email lors de la création du compte",
+    "customer_contact_default_role": "Rôle par défaut du contact client",
+    "imap_user": "Email",
+    "imap_password": "Mot de passe",
+    "imap_host": "Host",
+    "imap_port": "Port",
+    "light_modo_logo": "Logo du mode normale",
+    "dark_modo_logo": "Logo du mode sombre",
+    "logo_dimension_alert": "Les dimensions des logos ne doivent pas excéder les tailles suivantes",
+    "upload_logo": "Télécharger le logo"
+  },
+  "success": {
+    "save": "Les options sont mises à jour avec succès",
+    "upload_logo": "Logo est enregistré   avec succès"
+  },
+  "error": {
+    "save": "Échec de l'enregistrement des options",
+    "upload_logo": "Échec de l'enregistrement de logo"
+  },
+  "config": "Configuration"
+}

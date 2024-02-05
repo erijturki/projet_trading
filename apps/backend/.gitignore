@@ -1,0 +1,39 @@
+# OS X
+.DS_Store*
+Icon?
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+*~
+
+# npm
+node_modules
+*.log
+*.gz
+build
+
+# Plateform
+public/uploads/*/*.*
+!public/uploads/*/index.html
+files/*/*
+!files/*/index.html
+logs/*
+!logs/index.js
+
+# Misc
+coverage
+benchmarks/graphs
+
+.yarn
+.yarnrc.yml
+
+package-lock.json
+exiry.config.json
+data_importer/data
+!data_importer/data/tbl_ticket_statuses.json
