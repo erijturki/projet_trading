@@ -61,7 +61,7 @@ extend type Mutation {
     @hasAccess(slug: "permissions", scopes: ["edit"])
 
   grantAllScopesToRoleId(roleId: ID!): Void
-  # @hasAccess(slug: "permissions", scopes: ["edit"])
+  @hasAccess(slug: "permissions", scopes: ["edit"])
   denyAllScopesToRoleId(roleId: ID!): Void
     @hasAccess(slug: "permissions", scopes: ["edit"])
   """

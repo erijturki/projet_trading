@@ -1,7 +1,6 @@
 import { gql, useQuery } from "@apollo/client";
 import { List, Title } from "@mantine/core";
 import { useTranslation } from "next-i18next";
-import { useSearchParams } from "next/navigation";
 import { useRouter } from "next/router";
 import slugify from "slugify";
 import NewRoleWrapper from "./NewRoleWrapper";
@@ -23,14 +22,13 @@ export const gQlQuery = gql`
 
 function RolesWidgets() {
   const { t } = useTranslation();
-  const params = useSearchParams();
   const router = useRouter();
-  const routeSlug = params.get("slug");
+  const { slug } = router.query;
   const { loading, error, data, refetch } = useQuery(gQlQuery);
 
   const roles = (data && data.roles.nodes) || [];
 
-  if (roles.length > 1 && !routeSlug) {
+  if (roles.length > 1 && !slug) {
     let slug = "/admin/accesses-management/";
     const roleName = slugify(roles[0].name).toLowerCase();
     slug = slug + roles[0].id + "-" + roleName;

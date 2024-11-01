@@ -23,8 +23,8 @@ const gQlQuerys = gql`
   }
 `;
 const ACTIVE_ALL_PRIVILEGE = gql`
-  mutation GrantAllScopesToRoleId($id: ID!) {
-    grantAllScopesToRoleId(roleId: $id)
+  mutation GrantAllScopesToRoleId($roleId: ID!) {
+    grantAllScopesToRoleId(roleId: $roleId)
   }
 `;
 const DISABLE_ALL_PRIVILEGE = gql`
@@ -65,7 +65,7 @@ function AccessesTable() {
   }, [data]);
 
   const handleActiveAll = () => {
-    execActiveAll({ variables: { id: roleId } }).then(() => {
+    execActiveAll({ variables: { roleId } }).then(() => {
       refetch();
     });
   };
