@@ -4,7 +4,7 @@ export interface DBConfig {
   username: string;
   password: string;
   database: string;
-  port?: string;
+  port?: number;
   host: string;
   dialect: Dialect;
   tablePrefix: string;
