@@ -150,8 +150,10 @@ export function AuthContextProvider({ children }: AuthContextProviderProps) {
     }
   };
   useEffect(() => {
-    setLightLogo(data?.logoOptions?.[0].value);
-    setDarkLogo(data?.logoOptions?.[1].value);
+    // setLightLogo(data?.logoOptions?.[0].value);
+    // setDarkLogo(data?.logoOptions?.[1].value);
+    setLightLogo("");
+    setDarkLogo("");
   }, [data]);
 
   useEffect(() => {

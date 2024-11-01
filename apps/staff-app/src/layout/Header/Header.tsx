@@ -50,7 +50,7 @@ function ExiryHeader(props: Props) {
         />
       </MediaQuery>
       <Link href="/app/dashboard" className="items-center block">
-        <Logo priority={true} width={100} height={20} dark={true} />
+        <Logo priority={true} width={100} height={20} />
       </Link>
       <div className="flex-1 flex items-center justify-between gap-2">
         <div className="flex items-center justify-between flex-1 md:justify-start md:w-auto">
