@@ -16,7 +16,7 @@
     "Jamy",
     "Mailchimp",
     "Mantine",
-    "tekru",
+    "erijturki432",
     "WMUD"
   ], // Tell VSCode to use Prettier as default file formatter
   "typescript.tsdk": "node_modules\\typescript\\lib",

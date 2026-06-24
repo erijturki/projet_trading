@@ -9,10 +9,10 @@ function FooterSection() {
           <p className="text-gray-500 !text-xs font-bold">
             Made proudly in Tunisia by{" "}
             <Link
-              href="https://tekru.net"
-              className="hover:text-yellow-tekru transition"
+              href="https://github.com/erijturki"
+              className="hover:text-yellow-brand transition"
             >
-              Tekru Technologies
+              Erij Turki
             </Link>
           </p>
         </div>

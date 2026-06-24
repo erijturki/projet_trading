@@ -1,7 +1,7 @@
 # Timsoft support website
 
 Public interface of the **Timsoft support website** project.
-Created by **Tekru Technologies** (Tunisia).
+Created by **Erij Turki**.
 
 ## Installation
 
@@ -40,9 +40,9 @@ This interface interacts with the [WP Graphql](https://www.wpgraphql.com/)
 
 _In general the fine name is .env.[$environment]_
 
-## Deploy on Tekru
+## Deploy
 
-Deployment is done manually on the Tekru servers.
+Deployment is done manually.
 After a git pull on the server, devOps need to execute this set of commands
 
 ```bash
@@ -52,8 +52,8 @@ docker image prune -f
 
 ## Authors
 
-**Mohamed Kharrat** - kharrat.m [at] tekru.net
+**Erij Turki** - erijturki432 [at] gmail.com
 
 ## License
 
-Private code owned by **Tekru Technologies Inc**
+Private code owned by **Erij Turki**

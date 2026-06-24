@@ -1,5 +1,5 @@
 {
-  "name": "tekru-website",
+  "name": "customer-app",
   "version": "1.0.0-rc",
   "private": true,
   "scripts": {
@@ -73,7 +73,7 @@
     "autoprefixer": "^10.4.13",
     "cssnano": "^5.1.14",
     "eslint": "^8.28.0",
-    "eslint-config-tekru": "*",
+    "eslint-config-custom": "*",
     "husky": "^8.0.2",
     "lint-staged": "^13.0.4",
     "postcss": "^8.4.19",

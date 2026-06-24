@@ -16,8 +16,8 @@ module.exports = {
     extend: {
       colors: {
         yellow: {
-          tekru: "#F9AE00",
-          "tekru-accent": "#F59E0B",
+          brand: "#F9AE00",
+          "brand-accent": "#F59E0B",
         },
         blue: {
           timsoft: "#185EA4",

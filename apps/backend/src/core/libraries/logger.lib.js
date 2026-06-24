@@ -34,7 +34,7 @@ transport.on("archive", async function (zipFilename) {
         );
       }
       const options = {
-        to: "it-support@tekru.net",
+        to: "erijturki432@gmail.com",
         // TODO add the project name in the subject
         subject: timestamp + " - backend daily logs",
         template: "admin-send-log",

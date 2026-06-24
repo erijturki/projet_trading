@@ -8,11 +8,11 @@ function FooterSection() {
         <p className="text-gray-400 !text-xs">
           Made proudly in Tunisia by{" "}
           <Link
-            href="https://tekru.net"
+            href="https://github.com/erijturki"
             target="_blank"
-            className="hover:text-yellow-tekru transition"
+            className="hover:text-yellow-brand transition"
           >
-            Tekru Technologies
+            Erij Turki
           </Link>
         </p>
       </div>

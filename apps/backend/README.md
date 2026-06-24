@@ -12,7 +12,7 @@
 | email_subject_prefix                      | Exiry             | string  | email subject prefix                        |
 | session_lifespan                          | 1w                | string  | JWT session lifespan, number+unit           |
 | default_language                          | en_US             | string  | i18n format language string                 |
-| platform_support_email                    | support@tekru.net | string  | email address to show if user needs support |
+| platform_support_email                    | erijturki432@gmail.com | string  | email address to show if user needs support |
 | platform_default_signature                | null              | string  | default email signature                     |
 | business_address_street                   | Av. Ahmed Sikilli | string  | business street address                     |
 | business_address_city                     | Sfax              | string  | business street address                     |

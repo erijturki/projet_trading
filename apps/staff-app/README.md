@@ -1,7 +1,7 @@
 # TimDesk Staff app
 
 Frontend app for the timDesk Staff App.
-Created by **Tekru Technologies** (Tunisia).
+Created by **Erij Turki**.
 
 ## Installation
 
@@ -32,9 +32,9 @@ Your app should now be running on [localhost:3000](http://localhost:3000).
 
 _In general the fine name is .env.[$environment]_
 
-## Deploy on Tekru
+## Deploy
 
-Deployment is done manually on the Tekru servers.
+Deployment is done manually.
 After a git pull on the server, devOps need to execute this set of commands
 
 ```bash
@@ -44,10 +44,8 @@ docker image prune -f
 
 ## Authors
 
-**Mouafek Ben Khaled** - mouafek.k [at] tekru.net
-**Amira Chaabene** - amira.c [at] tekru.net
-**Mohamed Kharrat** - kharrat.m [at] tekru.net
+**Erij Turki** - erijturki432 [at] gmail.com
 
 ## License
 
-Private code owned by **Tekru Technologies Inc**
+Private code owned by **Erij Turki**
